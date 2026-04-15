@@ -3,7 +3,7 @@
 This is a simple Node.js/Express API deployed behind an Nginx reverse proxy.
 
 ## Live URL
-[Insert your live server IP or domain here, e.g., http://54.23.255.34]
+http://13.57.177.14/
 
 ## How to Run Locally
 
